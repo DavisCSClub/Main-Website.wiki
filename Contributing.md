@@ -5,7 +5,9 @@ To contribute, contact the repository owner or the Web Development Committee Cha
 ### Git
 * Always create issues for features or anything you are working on.
 * Start a given commit message with the issue number
+
     `git commit -m "{Closes | Fixes | Resolves} Issue #..."`
+
 * Always commit completed features. If a feature is too large, break it apart into sub-features.
 
 ### Test-Driven Development
