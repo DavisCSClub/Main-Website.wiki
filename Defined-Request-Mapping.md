@@ -1,6 +1,7 @@
 Pages | Request Mapping | Notes 
 ----- | --------------- | ----- 
-About | /about |
+About | 
+    /about |
 Committees | /committee/{committee_tag} | Path variable - committee tag
 Event | /event/{event_id} | Path variable - event id
 FAQ | /faq |
