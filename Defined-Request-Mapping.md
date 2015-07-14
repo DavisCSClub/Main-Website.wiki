@@ -1,3 +1,3 @@
-| Pages | Request Mapping | Notes |
-| ----- | --------------- | ----- |
-| Home  | /               |       |
+ Pages | Request Mapping | Notes 
+ ----- | --------------- | ----- 
+ Home  | /               |       
