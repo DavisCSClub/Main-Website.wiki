@@ -13,6 +13,6 @@ Timeline | /timeline | Optional request parameter, p, for page id
 
 Page | Request Mapping | Notes
 ---- | --------------- | -----
-Login | /login |
 Dashboard | /admin | 
+Login | /login |
 User Profile | /admin/profile |
