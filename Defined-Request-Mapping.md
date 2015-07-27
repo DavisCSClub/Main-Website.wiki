@@ -14,5 +14,16 @@ Timeline | /timeline | Optional request parameter, p, for page id
 Page | Request Mapping | Notes
 ---- | --------------- | -----
 Dashboard | /admin | 
+Event Creation | /admin/events/event/create |
+Event Editing | /admin/events/event/{eventId} |
+Event List | /admin/events |
 Login | /login |
 User Profile | /admin/profile |
+
+### Super
+Page | Request Mapping | Notes
+---- | --------------- | -----
+User Creation | /admin/super/users/create |
+User Editing | /admin/super/users/user/edit/{userId} |
+User Listing | /admin/super/users |
+
