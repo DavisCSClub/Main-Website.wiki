@@ -13,6 +13,7 @@ Timeline | /timeline | Optional request parameter, p, for page id
 
 Page | Request Mapping | Notes
 ---- | --------------- | -----
+Carousel | /admin/carousel | 
 Dashboard | /admin | 
 Event Creation | /admin/events/event/create |
 Event Editing | /admin/events/event/{eventId} |
