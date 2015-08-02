@@ -17,6 +17,15 @@ The most typical JUnit commands will be:
 
 See [JUnit API](http://junit.sourceforge.net/javadoc/) for more.
 
+To create a test:
+```java
+public class SomeTestClass {
+    @Test
+    public void test() {
+    }
+}
+```
+
 ## Mockito
 
 To create a mock object:
@@ -37,6 +46,14 @@ public class SomeTestclass {
 
     @InjectMocks
     private ClassToBeInjected myObject;
+}
+```
+
+To mock behavior:
+```java
+@Test
+public void test() {
+    Mockito.when(object.method(parameters)).thenReturn(returnObjectOrValue);
 }
 ```
 
