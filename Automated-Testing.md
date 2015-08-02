@@ -21,8 +21,11 @@ See [JUnit API](http://junit.sourceforge.net/javadoc/) for more.
 
 To create a mock object
 ```java
-@Mock
-private Object object;
+@RunWith(MockitoJUnitRunner.class)
+public class Test {
+    @Mock
+    private Object object;
+}
 ```
 
 ## Unit
