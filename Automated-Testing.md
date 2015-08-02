@@ -4,6 +4,8 @@
 * Mockito
 * PowerMockito
 
+*** Should only be using mock objects and mocked behavior for unit testing.
+
 ## Unit
 
 ## Integration
