@@ -19,12 +19,24 @@ See [JUnit API](http://junit.sourceforge.net/javadoc/) for more.
 
 ## Mockito
 
-To create a mock object
+To create a mock object:
 ```java
 @RunWith(MockitoJUnitRunner.class)
-public class Test {
+public class SomeTestClass {
     @Mock
     private Object object;
+}
+```
+
+To inject a mock object into an autowired member variable:
+```java
+@RunWith(MockitoJUnitRunner.class)
+public class SomeTestclass {
+    @Mock
+    private Object object;
+
+    @InjectMocks
+    private ClassToBeInjected myObject;
 }
 ```
 
