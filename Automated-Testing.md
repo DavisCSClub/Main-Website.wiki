@@ -57,6 +57,15 @@ public void test() {
 }
 ```
 
+To verify if an object called a method:
+```java
+@Test
+public void test() {
+   ...
+   Mockito.verify(object).method(parameters);
+}
+```
+
 ## Unit
 
 ## Integration
