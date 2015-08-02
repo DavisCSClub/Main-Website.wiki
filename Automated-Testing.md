@@ -86,6 +86,22 @@ public class SomeTestClass {
 }
 ```
 
+For Final Classes:
+
+```java
+@RunWith(PowerMockRunner.class)
+@PrepareForTest(ClassUsingTheFinalClass.class)
+public class SomeTestClass {
+    @Mock
+    private SomeFinalClass foo;
+
+    @Test
+    public void test() {
+        Mockito.when(foo.method(parameter)).thenReturn(returnValue);
+    }
+}
+```
+
 ## Unit
 
 ## Integration
