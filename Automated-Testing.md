@@ -102,6 +102,24 @@ public class SomeTestClass {
 }
 ```
 
+For Local Instantiations:
+
+```java
+@RunWith(PowerMockRunner.class)
+@PrepareForTest(ClassToBeInstantiated.class)
+public class SomeTestClass {
+    @Mock
+    private ClassToBeInstantiated foo;
+
+    @Test
+    public void test() {
+        // Instantiate only when method to be tested has call signature
+        // foo = new ClassToBeInstantiated(arg1, arg2);
+        PowerMockito.whenNew(ClassToBeInstantiated.class).withArguments(arg1, arg2).thenReturn(foo);
+    }
+}
+```
+
 ## Unit
 
 ## Integration
