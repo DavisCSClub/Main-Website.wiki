@@ -19,6 +19,10 @@ See [JUnit API](http://junit.sourceforge.net/javadoc/) for more.
 
 ## Mockito
 
+To create a mock object
+`@Mock
+private Object object;`
+
 ## Unit
 
 ## Integration
