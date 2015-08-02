@@ -66,6 +66,26 @@ public void test() {
 }
 ```
 
+## Power Mockito
+
+For heavy lifting mocking.
+
+For static methods:
+
+```java
+
+@RunWith(PowerMockRunner.class)
+@PrepareForTest(ClassWithStaticMethod.class)
+public class SomeTestClass {
+    @Test
+    public void test() {
+        PowerMockito.mockStatic(ClassWithStaticMethod.class);
+
+        Mockito.when(ClassWithStaticMethod.staticMethod(parameters)).thenReturn(returnValue);
+    }
+}
+```
+
 ## Unit
 
 ## Integration
