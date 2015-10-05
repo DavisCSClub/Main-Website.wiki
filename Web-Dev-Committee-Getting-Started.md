@@ -5,4 +5,5 @@
 2. Request to be added onto one of the DCSC Github dev teams.
 3. Setup a Bitbucket account and add the same SSH key. 
 4. Request access to the Bitbucket codebase. 
-5. Clone the build - `git clone --recursive git@github.com:DavisCSClub/Main-Website.git`
+5. Clone the build
+`git clone --recursive git@github.com:DavisCSClub/Main-Website.git`
