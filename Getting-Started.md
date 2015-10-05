@@ -17,3 +17,7 @@
 
 ## Running it Locally
 1. Run `./gradlew bootRun`.
+
+## Contributing
+* Always create an issue for any features or bugs.
+* Commit strictly only to the integration branch. Integration gets promoted to preview every Sunday night. Preview gets promoted to production every Sunday night. Any commits to preview/production directly will require a pull request.
