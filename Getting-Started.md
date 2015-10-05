@@ -14,3 +14,6 @@
 3. If you downloaded Eclipse, run `./gradlew cleanEclipse eclipse`.
 4. If you downloaded IntelliJ, run `./gradlew cleanIdea idea`.
 5. Open your IDE and import the project.
+
+## Running it Locally
+1. Run `./gradlew bootRun`.
