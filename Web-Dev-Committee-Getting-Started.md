@@ -1,1 +1,8 @@
 # Setup
+
+## Setting up the Codebase
+1. Setup a Github account and add your SSH key.
+2. Request to be added onto one of the DCSC Github dev teams.
+3. Setup a Bitbucket account and add the same SSH key. 
+4. Request access to the Bitbucket codebase. 
+5. Clone the build - `git clone git@github.com:DavisCSClub/Main-Website.git`
