@@ -7,3 +7,10 @@
 4. Request access to the Bitbucket codebase. 
 5. Clone the build
 `git clone --recursive git@github.com:DavisCSClub/Main-Website.git`
+
+## Setup for IDE
+1. Download either Eclipse or IntelliJ.
+2. Run `./gradlew build`.
+3. If you downloaded Eclipse, run `./gradlew cleanEclipse eclipse`.
+4. If you downloaded IntelliJ, run `./gradlew cleanIdea idea`.
+5. Open your IDE and import the project.
