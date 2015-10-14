@@ -1,8 +1,11 @@
 # Setup
 
+## Generating SSH Keys
+See https://help.github.com/articles/generating-ssh-keys/
+
 ## Setting up the Codebase
 1. Setup a Github account and add your SSH key.
-2. Request to be added onto one of the DCSC Github dev teams.
+2. Request to be added onto the Github Web Dev team.
 3. Setup a Bitbucket account and add the same SSH key. 
 4. Request access to the Bitbucket codebase. 
 5. Clone the build
